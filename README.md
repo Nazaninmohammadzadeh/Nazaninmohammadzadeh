@@ -8,13 +8,21 @@ Open to AI/ML engineering roles · [Kaggle](https://www.kaggle.com/nazaninmhz)
 
 ## Featured work
 
-| Project | What it is |
-|---|---|
-| [**ai-code-detector**](https://github.com/Nazaninmohammadzadeh/ai-code-detector) | Detects whether code was written by a person or by ChatGPT. The code behind my published study: TF-IDF + XGBoost with **99.3% held-out accuracy** on 10,000 C, C++, Java and Python samples, per-prediction SHAP explanations, robustness tests that expose where the model breaks, and an out-of-domain guard in a Django app and API. |
-| [**time-traveler**](https://github.com/Nazaninmohammadzadeh/time-traveler) | LLM role-play game where historical characters guard a secret, plus a **prompt-injection red-team study**: 13 attack types × 3 defences on Gemini 3.6 Flash. The hardened prompt leaked in 0 of 39 attacks and never spoiled the answer for fair players. |
-| [**ai-product-manager**](https://github.com/Nazaninmohammadzadeh/ai-product-manager) | **Multi-agent AI Product Owner** built with LangGraph: analyst, planner and revision agents turn meeting notes into a backlog, a human-in-the-loop step approves it, and the approved issues are opened in Jira. Google/Microsoft OAuth and encrypted credentials. |
-| [**Best-Article-Matching**](https://github.com/Nazaninmohammadzadeh/Best-Article-Matching) | Semantic article search: Gemini `text-embedding-004` vectors in a Qdrant database, served through FastAPI and a Streamlit interface. |
-| [**ar-menu**](https://github.com/Nazaninmohammadzadeh/ar-menu) | Restaurant menu that places dishes on the table as real-size 3D models through web AR, with no app to install. Includes a phone-scan-to-model pipeline, Android and iPhone formats, and table QR codes. [Live demo](https://nazaninmohammadzadeh.github.io/ar-menu/) |
+- **[ai-code-detector](https://github.com/Nazaninmohammadzadeh/ai-code-detector)**: detects whether code was written by
+  a person or by ChatGPT. The code behind my published study: TF-IDF + XGBoost with **99.3% held-out accuracy** on
+  10,000 C, C++, Java and Python samples, per-prediction SHAP explanations, robustness tests that expose where the model
+  breaks, and an out-of-domain guard in a Django app and API.
+- **[time-traveler](https://github.com/Nazaninmohammadzadeh/time-traveler)**: LLM role-play game where historical
+  characters guard a secret, plus a **prompt-injection red-team study**: 13 attack types × 3 defences on Gemini 3.6
+  Flash. The hardened prompt leaked in 0 of 39 attacks and never spoiled the answer for fair players.
+- **[ai-product-manager](https://github.com/Nazaninmohammadzadeh/ai-product-manager)**: **multi-agent AI Product Owner**
+  built with LangGraph. Analyst, planner and revision agents turn meeting notes into a backlog, a human-in-the-loop step
+  approves it, and the approved issues are opened in Jira. Google/Microsoft OAuth and encrypted credentials.
+- **[Best-Article-Matching](https://github.com/Nazaninmohammadzadeh/Best-Article-Matching)**: semantic article search
+  with Gemini `text-embedding-004` vectors in a Qdrant database, served through FastAPI and a Streamlit interface.
+- **[ar-menu](https://github.com/Nazaninmohammadzadeh/ar-menu)**: restaurant menu that places dishes on the table as
+  real-size 3D models through web AR, with no app to install. Includes a phone-scan-to-model pipeline, Android and
+  iPhone formats, and table QR codes. **[Live demo](https://nazaninmohammadzadeh.github.io/ar-menu/)**
 
 ## Publication
 
