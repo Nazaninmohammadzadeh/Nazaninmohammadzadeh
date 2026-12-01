@@ -4,7 +4,7 @@ AI/ML engineer. I build **LLM agents, retrieval systems and machine-learning mod
 interfaces that put them in front of users. I care about measuring whether a model actually works: baselines,
 honest evaluation, and the failure cases.
 
-Open to AI/ML engineering roles · [Kaggle](https://www.kaggle.com/nazaninmhz)
+Open to AI/ML engineering roles · [LinkedIn](https://www.linkedin.com/in/nazanin-mohammadzadeh/) · [Kaggle](https://www.kaggle.com/nazaninmhz)
 
 ## Featured work
 
