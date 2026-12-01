@@ -23,6 +23,10 @@ Open to AI/ML engineering roles · [LinkedIn](https://www.linkedin.com/in/nazani
 - **[ar-menu](https://github.com/Nazaninmohammadzadeh/ar-menu)**: restaurant menu that places dishes on the table as
   real-size 3D models through web AR, with no app to install. Includes a phone-scan-to-model pipeline, Android and
   iPhone formats, and table QR codes. **[Live demo](https://nazaninmohammadzadeh.github.io/ar-menu/)**
+- **[Hangster](https://github.com/Nazaninmohammadzadeh/Hangster)**: full-stack **realtime multiplayer** quiz and
+  party-game platform. Players join a room with a 6-digit code from the Expo mobile app or a browser, and a shared host
+  screen runs the game. Django Channels WebSocket server with server-authoritative scoring and timing, reconnect,
+  rotating refresh tokens and i18n; tested with pytest, Jest and Playwright.
 
 ## Publication
 
@@ -35,5 +39,5 @@ Compares TF-IDF, Doc2Vec and CodeBERT representations with four classifiers. Cod
 
 - **Machine learning:** Python, scikit-learn, XGBoost, TensorFlow/Keras, PyTorch, pandas
 - **LLMs and agents:** LangChain, LangGraph, CrewAI, RAG with Qdrant, Gemini and OpenAI APIs, promptfoo for evaluation
-- **Backend:** Django, FastAPI, Flask, Node.js, PostgreSQL, Docker
-- **Frontend:** React, Next.js, Streamlit
+- **Backend:** Django, Django Channels (WebSockets), FastAPI, Flask, Node.js, PostgreSQL, Redis, Docker
+- **Frontend and mobile:** React, Next.js, React Native (Expo), Streamlit
